@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import { useEffect } from "react";
 import Navbar from "./Navbar";
 import Footer from "./Footer";
+import StartProjectOverlay from "@/components/StartProjectOverlay";
 
 export default function Layout({ hideFooter = false }) {
   const location = useLocation();
@@ -27,6 +28,7 @@ export default function Layout({ hideFooter = false }) {
         </motion.main>
       </AnimatePresence>
       {!hideFooter && <Footer />}
+      <StartProjectOverlay />
     </div>
   );
 }
