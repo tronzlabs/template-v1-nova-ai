@@ -106,3 +106,8 @@ npm run lint      # ESLint
 - Framer Motion 12
 - React Router 7
 - Lucide React (icons) + custom brand SVGs
+
+## Branding
+
+- Template branding and attribution by Tronzlabs
+- Website: [tronzlabs.com](https://tronzlabs.com)
